@@ -1,1 +1,1 @@
-Welcome to the Allo wiki!
+<input type="text" >
